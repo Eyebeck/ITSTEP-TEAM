@@ -1,0 +1,56 @@
+.Espanolgreeting{
+    color: #FF6200;
+    margin-left: 500px;
+}
+#something{
+    color: aquamarine;
+}
+.Below{
+    color: blueviolet;
+}
+button{
+    border-radius: 10px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    
+}
+body{
+    margin-top: 2px;
+}
+h2{
+    margin: auto;
+}
+div {
+   margin-top: 2px;
+   text-align: center;
+}
+.container{
+    width: auto;
+}
+header{
+    border: solid 20px black;
+    background: red;
+    height: 150px;
+}
+nav{
+    border: solid 5px red;
+    background: #afdeff;
+    float: right;
+    height: 150px;
+    width: 25%;
+}
+main{
+    border: solid 4px black;
+    background: #85D6E5;
+    float: left;
+    height: 150px;
+    width: 75%;
+    }
+footer{
+    border: solid 5px red;
+    background: #afdeff;
+    height: 150px;
+    width: 100%;
+}
